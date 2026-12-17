@@ -120,6 +120,8 @@ dialog::backdrop{transition:opacity .3s}dialog.bye::backdrop{opacity:0}@starting
 @media(min-width:561px){.figs{font-size:clamp(26px,min(5vw,5.6vh),66px);line-height:1.08}.figs button{display:block;white-space:nowrap}.figs i{display:none}.hr .role b{font-size:clamp(22px,min(2.75vw,4.2vh),42px)}.hr .role{font-size:clamp(18px,min(1.9vw,3vh),28px)}.hr .k{font-size:clamp(17px,1.7vw,24px)}}
 @media(max-width:560px){.hr{flex-direction:row;align-items:center;justify-content:space-between}}
 @media(min-width:861px){.still #shots{height:auto}}
+/* no bounce at the ends: the drawn layer can't follow it */
+html,body{overscroll-behavior-y:none}
 #bk{position:absolute;inset:0;z-index:-1;pointer-events:none}
 @media(max-width:860px){body{position:relative}#silk{position:sticky;top:0;display:block}#contact .pin{height:100dvh}#dock{margin-bottom:26px}.still #contact .pin{height:100dvh;min-height:520px}.still #contact #prints{height:auto;min-height:0}.still #top{padding-bottom:calc(100lvh - 100svh)}#cv .bar{left:0}}
 @media(max-width:699px){#gate{position:absolute;inset:0 0 auto;height:100vh;height:100lvh;background:none}#enter{bottom:auto;top:calc(100svh - 84px)}}
