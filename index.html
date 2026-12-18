@@ -122,6 +122,7 @@ dialog::backdrop{transition:opacity .3s}dialog.bye::backdrop{opacity:0}@starting
 @media(min-width:861px){.still #shots{height:auto}}
 /* no bounce at the ends: the drawn layer can't follow it */
 html,body{overscroll-behavior-y:none}
+/* the photos keep their own 3:2 shape, nothing cut off */#shots{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;container-type:size}#shots .shot2{flex:none;aspect-ratio:3/2;height:auto;width:min(100%,calc((100cqh - 10px)*.75))}@media(max-width:860px){#shots{flex-direction:row}#shots .shot2{width:min(calc((100cqw - 10px)/2),calc(100cqh*1.5))}}.still #shots{container-type:normal;flex-direction:column}.still #shots .shot2{width:100%}
 #bk{position:absolute;inset:0;z-index:-1;pointer-events:none}
 @media(max-width:860px){body{position:relative}#silk{position:sticky;top:0;display:block}#contact .pin{height:100dvh}#dock{margin-bottom:26px}.still #contact .pin{height:100dvh;min-height:520px}.still #contact #prints{height:auto;min-height:0}.still #top{padding-bottom:calc(100lvh - 100svh)}#cv .bar{left:0}}
 @media(max-width:699px){#gate{position:absolute;inset:0 0 auto;height:100vh;height:100lvh;background:none}#enter{bottom:auto;top:calc(100svh - 84px)}}
@@ -206,4 +207,5 @@ HexLabs Organization | President  Oct 2024 — Sept 2025
 • Highlights: GitHub COO keynote speaker, AWS workshop, sponsor fair, YC referral opportunities, 268 project submissions judged.</div></dialog>
 <canvas id="gen" style="display:none" aria-hidden="true"></canvas>
 <script src="app.js?v=36"></script>
+<script data-goatcounter="https://jessicazxlee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
